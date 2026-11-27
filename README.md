@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/kavya-2026/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0404-sum-of-left-leaves](https://github.com/kavya-2026/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0684-redundant-connection](https://github.com/kavya-2026/DSA/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/kavya-2026/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/kavya-2026/DSA/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kavya-2026/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Breadth-First Search
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/kavya-2026/DSA/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/kavya-2026/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0684-redundant-connection](https://github.com/kavya-2026/DSA/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/kavya-2026/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/kavya-2026/DSA/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kavya-2026/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Tree
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/kavya-2026/DSA/tree/master/0200-number-of-islands) |
 | [0684-redundant-connection](https://github.com/kavya-2026/DSA/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/kavya-2026/DSA/tree/master/0685-redundant-connection-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/kavya-2026/DSA/tree/master/0133-clone-graph) |
 | [0684-redundant-connection](https://github.com/kavya-2026/DSA/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/kavya-2026/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/kavya-2026/DSA/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kavya-2026/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Heap (Priority Queue)
